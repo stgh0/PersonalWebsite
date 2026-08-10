@@ -1,0 +1,12 @@
+// STYLE REMINDER: About is an editorial portrait, not a résumé card; the copy stays concise while the page carries the duality visually.
+import SiteNav from "@/components/SiteNav";
+import SiteFooter, { SectionLabel } from "@/components/SiteFooter";
+import ArtisticArtifacts from "@/components/ArtisticArtifacts";
+
+const interests = ["MATHEMATICS", "ART", "PSYCHOLOGY", "AI", "ABSTRACTION", "SPACE", "PHOTOGRAPHY", "MUSIC", "TYPOGRAPHY", "DESIGN"];
+const technical = ["C", "C++", "PYTHON", "JAVA", "HTML", "CSS", "JAVASCRIPT", "SQL", "NUMPY", "PANDAS", "POWER BI", "HYPERLEDGER FABRIC", "GIT / GITHUB", "AI / ML"];
+const creative = ["CANVA", "VISUAL DESIGN", "PRESENTATION DESIGN", "TYPOGRAPHY", "LAYOUT", "VISUAL STORYTELLING", "CREATIVE DIRECTION", "DIGITAL CONTENT"];
+
+export default function About() {
+  return <main className="route-page about-route"><SiteNav /><section className="route-hero about-hero"><SectionLabel number="02" children="ABOUT / THE DUALITY" /><div className="route-heading"><h1>I LIKE TO KNOW<br /><em>WHY IT WORKS.</em></h1><p>I am a Computer Science & Engineering student exploring Artificial Intelligence & Machine Learning — and the space around them.</p></div></section><section className="route-section about-copy-section"><div className="about-copy-large"><p>I care about systems, intelligence, and data. I also care about typography, colour, visual communication, and the strange little decisions that make an idea feel alive.</p><p>I spend time thinking about how information is presented, not just what information contains. I like taking something technically complicated and making it visually understandable.</p><p className="copy-note">The interesting part is usually where the two meet.</p></div></section><section className="route-section worlds-section"><SectionLabel number="03" children="THE TECHNICAL + THE VISUAL" /><div className="worlds-grid"><div><span className="skill-heading">01 / TECHNICAL</span><div className="skill-cloud">{technical.map((skill) => <span key={skill}>{skill}</span>)}</div></div><div><span className="skill-heading">02 / CREATIVE</span><div className="skill-cloud creative-cloud">{creative.map((skill) => <span key={skill}>{skill}</span>)}</div></div></div></section><section className="route-section interest-route-section"><SectionLabel number="04" children="PERSONAL INTERESTS / SIGNALS" /><div className="interest-field">{interests.map((interest) => <span key={interest}>{interest}</span>)}</div></section><ArtisticArtifacts /><SiteFooter /></main>;
+}
