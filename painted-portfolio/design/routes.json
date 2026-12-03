@@ -1,0 +1,67 @@
+[
+  {
+    "route": "/",
+    "title": "Shivtej Ghorpade",
+    "art": "forest"
+  },
+  {
+    "route": "/about/",
+    "title": "About me",
+    "art": "olive-pickers"
+  },
+  {
+    "route": "/skills/",
+    "title": "Tools of the trade",
+    "art": "arlesienne"
+  },
+  {
+    "route": "/work/",
+    "title": "Selected work",
+    "art": "wheat-field"
+  },
+  {
+    "route": "/research/",
+    "title": "Questions worth following",
+    "art": "cypresses"
+  },
+  {
+    "route": "/achievements/",
+    "title": "Along the way",
+    "art": "sunflowers"
+  },
+  {
+    "route": "/elsewhere/",
+    "title": "Elsewhere",
+    "art": "irises"
+  },
+  {
+    "route": "/contact/",
+    "title": "Let’s make a connection",
+    "art": "roses"
+  },
+  {
+    "route": "/work/pharmachain/",
+    "title": "PharmaChain",
+    "art": "oleanders"
+  },
+  {
+    "route": "/work/finance-tracker/",
+    "title": "Finance Tracker for Students",
+    "art": "bouquet"
+  },
+  {
+    "route": "/work/lost-and-found/",
+    "title": "Lost & Found",
+    "art": "shoes"
+  },
+  {
+    "route": "/work/personal-music-assistant/",
+    "title": "Personal Music Assistant",
+    "art": "fireplace"
+  },
+  {
+    "route": "/credits/",
+    "title": "A note on the paintings",
+    "art": "self-portrait"
+  }
+]
