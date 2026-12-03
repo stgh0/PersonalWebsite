@@ -1,0 +1,49 @@
+/* Preserve the original capsule; only the current menu item gains an outline. */
+.nav-links a {
+  border: 1px solid transparent;
+  border-radius: 100px;
+  transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease;
+}
+.nav-links a[aria-current="page"] {
+  border-color: rgba(14, 49, 28, .7);
+  background: rgba(233, 243, 211, .12);
+}
+.nav-links a[aria-current="page"]::after { opacity: 0; }
+
+/* Three panes of forest-tinted glass travel together, with staggered edges. */
+.page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+  isolation: isolate;
+}
+.page-transition > span {
+  position: absolute;
+  inset: 0;
+  transform: translateX(105%);
+  background: rgba(17, 44, 29, .92);
+  box-shadow: -12px 0 30px rgba(4, 22, 12, .12);
+}
+.page-transition > span:nth-child(2) { background: rgba(88, 111, 67, .9); }
+.page-transition > span:nth-child(3) {
+  background: rgba(174, 194, 144, .86);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.page-entering .page-transition,
+.page-leaving .page-transition,
+.page-revealing .page-transition {
+  visibility: visible;
+  pointer-events: auto;
+}
+.page-entering .page-transition > span { transform: translateX(0%); }
+.page-entering .page-transition > span,
+.page-leaving .page-transition > span,
+.page-revealing .page-transition > span { will-change: transform; }
+@media (prefers-reduced-motion: reduce) {
+  .page-transition { display: none !important; }
+  .nav-links a { transition: border-color 100ms ease, background-color 100ms ease; }
+}

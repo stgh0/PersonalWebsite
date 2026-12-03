@@ -1,0 +1,54 @@
+[
+  {
+    "kind": "pharma",
+    "title": "PharmaChain",
+    "pin": "https://in.pinterest.com/pin/474777985731800656/",
+    "image": "https://i.pinimg.com/1200x/a7/fb/b7/a7fbb7b47af0c9603d07389fa00ce619.jpg",
+    "creator": null,
+    "source": null,
+    "alt": "A warm orange photograph of a silhouetted hand holding a capsule near a face.",
+    "width": 1199,
+    "height": 1496,
+    "file": "project-pharma-pinterest.webp",
+    "small": "project-pharma-pinterest-small.webp"
+  },
+  {
+    "kind": "finance",
+    "title": "Finance Tracker for Students",
+    "pin": "https://in.pinterest.com/pin/4596556831478850112/",
+    "image": "https://static.standard.co.uk/2026/02/11/8/56/Student-Loans.jpeg?width=1200&auto=webp&quality=75",
+    "creator": "The Standard",
+    "source": "https://www.standard.co.uk/news/uk/student-loan-plan-2-interest-rate-threshold-freeze-b1270521.html",
+    "alt": "A yellow and black editorial collage of graduates, coins and student finance.",
+    "width": 1200,
+    "height": 751,
+    "file": "project-finance-pinterest.webp",
+    "small": "project-finance-pinterest-small.webp"
+  },
+  {
+    "kind": "lost",
+    "title": "Lost & Found",
+    "pin": "https://in.pinterest.com/pin/213921051019591769/",
+    "image": "https://i.pinimg.com/736x/4f/c3/31/4fc331faa2e7c16c6f6c6faa4f256eeb.jpg",
+    "creator": "Ingrid Photography",
+    "source": "https://www.flickr.com/photos/regosingrid/3272121024/",
+    "alt": "An antique key resting on blue and white textured snow, photographed by Ingrid Photography.",
+    "width": 640,
+    "height": 445,
+    "file": "project-lost-pinterest.webp",
+    "small": "project-lost-pinterest-small.webp"
+  },
+  {
+    "kind": "music",
+    "title": "Personal Music Assistant",
+    "pin": "https://in.pinterest.com/pin/682717624798678041/",
+    "image": "https://i.pinimg.com/1200x/ba/2a/16/ba2a162b913fa4707dbcedcf23c8d3d2.jpg",
+    "creator": "HarryHead_Design",
+    "source": "https://www.instagram.com/p/DMN067_IrnA/",
+    "alt": "A sculptural headphone concept in sage, cream and orange by HarryHead_Design.",
+    "width": 1200,
+    "height": 1500,
+    "file": "project-music-pinterest.webp",
+    "small": "project-music-pinterest-small.webp"
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "place": "1st place",
+    "title": "Webverse 2026",
+    "context": "Team Decoders",
+    "description": "Won with Team Decoders at the national-level hackathon organised by Code Catalyst, MES College of Engineering, Pune. The competition progressed from a quiz and idea submission to a working-prototype presentation.",
+    "links": [
+      {"label": "Organizer event page", "url": "https://unstop.com/hackathons/webverse-hackathon-modern-education-societys-college-of-engineering-mes-pune-1733529"}
+    ]
+  },
+  {
+    "place": "2nd runner-up",
+    "title": "Datathon 2026",
+    "context": "GirlScript Pune · PharmaChain",
+    "description": "Team Decoders presented PharmaChain, exploring medicine traceability and authenticity, at GirlScript Club MITAOE’s data analytics and innovation competition. My contribution to PharmaChain was the frontend.",
+    "links": [
+      {"label": "Organizer event page", "url": "https://unstop.com/hackathons/datathon-2026-mit-academy-of-engineering-mitaoe-pune-maharashtra-1643148/amp"}
+    ]
+  },
+  {
+    "place": "3rd runner-up",
+    "title": "PromptWars 2026",
+    "context": "Prompt engineering",
+    "description": "A competition bringing creative problem-solving, prompting and AI-assisted building together.",
+    "links": []
+  },
+  {
+    "place": "Top 10",
+    "title": "Campusathon 2026",
+    "context": "Simply Updify",
+    "description": "A Top 10 finish in Simply Updify’s national online hackathon focused on challenges faced by students and educational institutions, with stages for abstract screening, development, elimination and the finale.",
+    "links": [
+      {"label": "Organizer event page", "url": "https://unstop.com/hackathons/campusathon-2026-simply-updify-1748322/amp"}
+    ]
+  },
+  {
+    "place": "Finalist",
+    "title": "GDG hackathon",
+    "context": "Hackathon",
+    "description": "A finalist finish in a GDG hackathon.",
+    "links": []
+  }
+]
